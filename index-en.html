@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A one tap mining game for iPhone. Wait for the gap, send the claw, take the diamond. No ads between rounds.">
+<title>Diamond Master: one tap, one shot</title>
+<style>
+  :root { color-scheme: dark; --rock: #160e1e; --seam: #2a1a33; --cream: #f6ece0; --soft: #c3b2c6; --stone: #5fd6d6; --copper: #d98a4e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--rock); color: var(--cream); font: 18px/1.6 -apple-system, "Segoe UI", system-ui, sans-serif; }
+  a { color: var(--stone); }
+  a:focus-visible { outline: 3px solid var(--stone); outline-offset: 3px; }
+  img { display: block; max-width: 100%; height: auto; }
+  .wrap { max-width: 66rem; margin: 0 auto; padding: 0 1.25rem; }
+  .top { background: linear-gradient(#4a2c52, var(--rock)); }
+  header { display: flex; align-items: center; gap: .75rem; padding-top: 1rem; padding-bottom: 1rem; }
+  header img { width: 44px; border-radius: 10px; }
+  header strong { flex: 1; font-size: 1.05rem; }
+  header a { padding: .6rem 0; }
+  .hero { display: grid; gap: 2rem; padding-top: 1.5rem; padding-bottom: 3rem; }
+  h1 { font-size: clamp(2.3rem, 7vw, 4rem); line-height: 1.05; letter-spacing: -.02em; margin: 0 0 1rem; text-wrap: balance; }
+  h2 { font-size: clamp(1.5rem, 4vw, 2.1rem); line-height: 1.15; margin: 0 0 .6rem; text-wrap: balance; }
+  p { margin: 0 0 1rem; max-width: 34rem; }
+  .soon { display: inline-block; border: 2px solid var(--copper); border-radius: 14px; padding: .7rem 1.1rem; margin-top: .4rem; }
+  .phone { width: min(17rem, 78vw); margin: 0 auto; border: 3px solid #96624a; border-radius: 2rem; overflow: hidden; }
+  .row { display: grid; gap: 1.75rem; align-items: center; padding-top: 3rem; padding-bottom: 3rem; border-top: 1px solid var(--seam); }
+  dl { margin: 0; } dt { font-weight: 700; margin-top: 1.1rem; } dd { margin: 0; color: var(--soft); max-width: 34rem; }
+  footer { border-top: 1px solid var(--seam); color: var(--soft); padding-top: 1.5rem; padding-bottom: 3rem; }
+  footer a { display: inline-block; padding: .6rem 1.25rem .6rem 0; }
+  .date { color: var(--soft); font-size: .95rem; }
+  @media (min-width: 48rem) { .hero, .row { grid-template-columns: 1.2fr 1fr; } .hero { align-items: center; } .row.turn > :first-child { order: 2; } .phone { width: 18rem; } }
+</style>
+</head>
+<body>
+<div class="top">
+<header class="wrap"><img src="img/icon.png" width="44" height="44" alt="Diamond Master"><strong>Diamond Master</strong><a href="index-tr.html" lang="tr" hreflang="tr">Türkçe</a></header>
+<div class="wrap hero"><div>
+<h1>Can you get the diamond behind the rock?</h1>
+<p>A claw swings above the mine. Tap, and it flies. It grabs the first thing it hits, so the only question is when.</p>
+<p class="soon">Coming to the App Store for iPhone</p>
+</div><div class="phone"><img src="img/en_1.jpg" width="590" height="1278" alt="The game: a claw aims at two diamonds behind ice doors."></div></div>
+</div>
+<main>
+<section class="wrap row turn"><div>
+<h2>Wrong stone? Let go.</h2>
+<p>Light stones come back fast. A heavy rock keeps the reel busy, and time runs on. You can drop it and aim again. That costs you the shot, and sometimes it is the best move of the round.</p>
+</div><div class="phone"><img src="img/en_3.jpg" width="590" height="1278" alt="Crystal cave: a rock hangs in front, a geode slides past it."></div></section>
+<section class="wrap row"><div>
+<h2>Four mines, one new idea each</h2>
+<dl>
+<dt>The first mine</dt><dd>The claw, the stones, the rocks.</dd>
+<dt>Crystal cave</dt><dd>Geodes slide along their tracks. Aim where they will be.</dd>
+<dt>Ice mine</dt><dd>Doors open and shut.</dd>
+<dt>Lava cave</dt><dd>Break the crust first, then take what is inside.</dd>
+</dl>
+</div><div class="phone"><img src="img/en_2.jpg" width="590" height="1278" alt="Lava cave: two stones sit inside a glowing crust."></div></section>
+<section class="wrap row turn"><div>
+<h2>What we left out</h2>
+<p>No ads between rounds, no banners, no energy, no account. Nothing is sold for real money: the coins for a better claw come from playing. If you want an extra reward you can choose to watch a video, and every level can be finished without one.</p>
+<p>It works without internet, with a clock or with a fixed number of shots, in English and Turkish.</p>
+</div><div class="phone"><img src="img/en_4.jpg" width="590" height="1278" alt="The workshop, where coins buy a better claw."></div></section>
+</main>
+<footer class="wrap">
+<p>Diamond Master is made by Wise Game Studio. <a href="mailto:wisegamestudio@gmail.com">wisegamestudio@gmail.com</a></p>
+<p><a href="privacy-en.html">Privacy</a><a href="support-en.html">Support</a></p>
+<p class="date">Last changed: 28 December 2026</p>
+</footer>
+</body>
+</html>
